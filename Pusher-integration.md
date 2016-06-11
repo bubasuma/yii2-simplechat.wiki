@@ -1,4 +1,4 @@
-# Using [Pusher](https://pusher.com)
+# Using Pusher
 Integrating Pusher with `simplechat` is very easy.
 ## Get your free API keys
 [Create an account](https://dashboard.pusher.com/accounts/sign_up), and make a note of `your app_id`, `app_key` and `app_secret`.

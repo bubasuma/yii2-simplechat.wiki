@@ -1,1 +1,1 @@
-Welcome to the yii2-simplechat wiki!
+![yii simple chat demo page](http://i.imgur.com/1YZdjN8.png "yii simple chat demo page")
